@@ -3953,9 +3953,9 @@
           "location": "Hard Rock Stadium",
           "isConferenceGame": true,
           "isRivalry": false,
-          "status": "upcoming",
-          "homeScore": null,
-          "awayScore": null,
+          "status": "final",
+          "homeScore": 14,
+          "awayScore": 16,
           "isFeatured": false
         },
         {
@@ -3969,9 +3969,9 @@
           "location": "Lane Stadium",
           "isConferenceGame": true,
           "isRivalry": false,
-          "status": "upcoming",
-          "homeScore": null,
-          "awayScore": null,
+          "status": "final",
+          "homeScore": 17,
+          "awayScore": 24,
           "isFeatured": false
         },
         {
@@ -3985,9 +3985,9 @@
           "location": "Scott Stadium",
           "isConferenceGame": true,
           "isRivalry": false,
-          "status": "upcoming",
-          "homeScore": null,
-          "awayScore": null,
+          "status": "final",
+          "homeScore": 16,
+          "awayScore": 21,
           "isFeatured": false
         },
         {
@@ -4001,9 +4001,9 @@
           "location": "Acrisure Stadium",
           "isConferenceGame": false,
           "isRivalry": false,
-          "status": "upcoming",
-          "homeScore": null,
-          "awayScore": null,
+          "status": "final",
+          "homeScore": 14,
+          "awayScore": 9,
           "isFeatured": false
         },
         {
@@ -4017,9 +4017,9 @@
           "location": "Bobby Dodd Stadium",
           "isConferenceGame": true,
           "isRivalry": false,
-          "status": "upcoming",
-          "homeScore": null,
-          "awayScore": null,
+          "status": "final",
+          "homeScore": 3,
+          "awayScore": 39,
           "isFeatured": false
         },
         {
@@ -4033,9 +4033,9 @@
           "location": "Joe Aillet Stadium",
           "isConferenceGame": false,
           "isRivalry": false,
-          "status": "upcoming",
-          "homeScore": null,
-          "awayScore": null,
+          "status": "final",
+          "homeScore": 7,
+          "awayScore": 35,
           "isFeatured": false
         },
         {
@@ -4049,9 +4049,9 @@
           "location": "Notre Dame Stadium",
           "isConferenceGame": false,
           "isRivalry": false,
-          "status": "upcoming",
-          "homeScore": null,
-          "awayScore": null,
+          "status": "final",
+          "homeScore": 41,
+          "awayScore": 38,
           "isFeatured": true
         },
         {
@@ -4065,9 +4065,9 @@
           "location": "JMA Wireless Dome",
           "isConferenceGame": false,
           "isRivalry": false,
-          "status": "upcoming",
-          "homeScore": null,
-          "awayScore": null,
+          "status": "final",
+          "homeScore": 49,
+          "awayScore": 14,
           "isFeatured": false
         }
       ]
@@ -4090,9 +4090,9 @@
           "location": "Carter-Finley Stadium",
           "isConferenceGame": true,
           "isRivalry": false,
-          "status": "upcoming",
-          "homeScore": null,
-          "awayScore": null,
+          "status": "final",
+          "homeScore": 14,
+          "awayScore": 19,
           "isFeatured": true
         },
         {
@@ -4106,9 +4106,9 @@
           "location": "Wallace Wade Stadium",
           "isConferenceGame": true,
           "isRivalry": false,
-          "status": "upcoming",
-          "homeScore": null,
-          "awayScore": null,
+          "status": "final",
+          "homeScore": 28,
+          "awayScore": 6,
           "isFeatured": false
         },
         {
@@ -4123,9 +4123,9 @@
           "isConferenceGame": true,
           "isRivalry": true,
           "rivalryName": "The Big Game",
-          "status": "upcoming",
-          "homeScore": null,
-          "awayScore": null,
+          "status": "final",
+          "homeScore": 30,
+          "awayScore": 6,
           "isFeatured": false
         },
         {
@@ -4139,9 +4139,9 @@
           "location": "Kenan Memorial Stadium",
           "isConferenceGame": true,
           "isRivalry": false,
-          "status": "upcoming",
-          "homeScore": null,
-          "awayScore": null,
+          "status": "final",
+          "homeScore": 14,
+          "awayScore": 24,
           "isFeatured": false
         },
         {
@@ -4155,9 +4155,9 @@
           "location": "Alumni Stadium",
           "isConferenceGame": false,
           "isRivalry": false,
-          "status": "upcoming",
-          "homeScore": null,
-          "awayScore": null,
+          "status": "final",
+          "homeScore": 36,
+          "awayScore": 0,
           "isFeatured": false
         },
         {
@@ -4171,9 +4171,9 @@
           "location": "Hard Rock Stadium",
           "isConferenceGame": true,
           "isRivalry": false,
-          "status": "upcoming",
-          "homeScore": null,
-          "awayScore": null,
+          "status": "final",
+          "homeScore": 31,
+          "awayScore": 30,
           "isFeatured": false
         },
         {
@@ -4187,9 +4187,9 @@
           "location": "Acrisure Stadium",
           "isConferenceGame": true,
           "isRivalry": false,
-          "status": "upcoming",
-          "homeScore": null,
-          "awayScore": null,
+          "status": "final",
+          "homeScore": 0,
+          "awayScore": 34,
           "isFeatured": false
         },
         {
@@ -4203,9 +4203,9 @@
           "location": "Lane Stadium",
           "isConferenceGame": false,
           "isRivalry": false,
-          "status": "upcoming",
-          "homeScore": null,
-          "awayScore": null,
+          "status": "final",
+          "homeScore": 37,
+          "awayScore": 40,
           "isFeatured": false
         }
       ]
@@ -4233,9 +4233,9 @@
           "location": "California Memorial Stadium",
           "isConferenceGame": true,
           "isRivalry": false,
-          "status": "upcoming",
-          "homeScore": null,
-          "awayScore": null,
+          "status": "final",
+          "homeScore": 30,
+          "awayScore": 20,
           "isFeatured": false
         },
         {
@@ -4250,9 +4250,9 @@
           "isConferenceGame": false,
           "isRivalry": true,
           "rivalryName": "Clean, Old-Fashioned Hate",
-          "status": "upcoming",
-          "homeScore": null,
-          "awayScore": null,
+          "status": "final",
+          "homeScore": 10,
+          "awayScore": 7,
           "isFeatured": false
         },
         {
@@ -4266,9 +4266,9 @@
           "location": "Stanford Stadium",
           "isConferenceGame": false,
           "isRivalry": false,
-          "status": "upcoming",
-          "homeScore": null,
-          "awayScore": null,
+          "status": "final",
+          "homeScore": 14,
+          "awayScore": 7,
           "isFeatured": false
         },
         {
@@ -4283,9 +4283,9 @@
           "isConferenceGame": false,
           "isRivalry": true,
           "rivalryName": "Governor's Cup",
-          "status": "upcoming",
-          "homeScore": null,
-          "awayScore": null,
+          "status": "final",
+          "homeScore": 49,
+          "awayScore": 7,
           "isFeatured": false
         },
         {
@@ -4299,9 +4299,9 @@
           "location": "Kenan Memorial Stadium",
           "isConferenceGame": true,
           "isRivalry": true,
-          "status": "upcoming",
-          "homeScore": null,
-          "awayScore": null,
+          "status": "final",
+          "homeScore": 30,
+          "awayScore": 23,
           "isFeatured": true
         },
         {
@@ -4315,9 +4315,9 @@
           "location": "Scott Stadium",
           "isConferenceGame": false,
           "isRivalry": false,
-          "status": "upcoming",
-          "homeScore": null,
-          "awayScore": null,
+          "status": "final",
+          "homeScore": 44,
+          "awayScore": 27,
           "isFeatured": false
         },
         {
@@ -4332,10 +4332,33 @@
           "isConferenceGame": false,
           "isRivalry": true,
           "rivalryName": "Palmetto Bowl",
+          "status": "final",
+          "homeScore": 38,
+          "awayScore": 10,
+          "isFeatured": false
+        }
+      ]
+    },
+    "14": {
+      "weekTitle": "ACC Championship",
+      "weekDate": "December 9, 2028",
+      "byeTeamIds": [],
+      "games": [
+        {
+          "id": "2028-w14-g1",
+          "homeTeamId": "louisville",
+          "awayTeamId": "wake-forest",
+          "homeTeamName": "Louisville Cardinals",
+          "awayTeamName": "Wake Forest Demon Deacons",
+          "gameTime": "Sat 12:00 PM ET",
+          "network": "ACC Championship",
+          "location": "Bank of America Stadium",
+          "isConferenceGame": false,
+          "isRivalry": false,
           "status": "upcoming",
           "homeScore": null,
           "awayScore": null,
-          "isFeatured": false
+          "isFeatured": true
         }
       ]
     }
