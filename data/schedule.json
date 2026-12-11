@@ -4356,8 +4356,8 @@
           "isConferenceGame": false,
           "isRivalry": false,
           "status": "final",
-          "homeScore": null,
-          "awayScore": null,
+          "homeScore": 44,
+          "awayScore": 18,
           "isFeatured": true,
           "winner": "home"
         }
