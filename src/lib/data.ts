@@ -59,6 +59,14 @@ export async function getRankings(season: number, week: number): Promise<WeekRan
   return data[String(season)]?.[String(week)] ?? null;
 }
 
+/** Poll for `week`, or the most recent earlier poll when that week has none
+ * (e.g. bowl season, when no new poll is saved). */
+export async function getLatestRankings(season: number, week: number): Promise<WeekRankings | null> {
+  const data = await readJSON<Record<string, Record<string, WeekRankings>>>('rankings.json');
+  const weeks = Object.keys(data[String(season)] ?? {}).map(Number).filter((w) => w <= week).sort((a, b) => b - a);
+  return weeks.length ? data[String(season)][String(weeks[0])] : null;
+}
+
 export async function getSchedule(season: number, week: number): Promise<WeekSchedule | null> {
   const data = await readJSON<Record<string, Record<string, WeekSchedule>>>('schedule.json');
   return data[String(season)]?.[String(week)] ?? null;

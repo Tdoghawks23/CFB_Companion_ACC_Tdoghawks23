@@ -1337,6 +1337,38 @@
         "syracuse",
         "poll"
       ]
+    },
+    "15": {
+      "title": "Bowl Season: Louisville Wins Back-to-Back National Championships",
+      "subtitle": "The Cardinals repeat as ACC and national champions, Syracuse reaches the Playoff semifinal, and the ACC goes 10-5 in the postseason",
+      "author": "Tdoghawks23",
+      "publishDate": "2029-01-17",
+      "sections": [
+        {
+          "heading": "From the Commissioners",
+          "content": "People of the ACC,\n\nThe 2028 season is officially in the books, and it ended the same way the last one did. **Louisville is your national champion.** Let's wrap this thing up.\n\n**🏆 BACK-TO-BACK: LOUISVILLE 17, OHIO STATE 14**\n\nThe Cardinals went through the whole bracket and finished it. **Louisville** beat top-ranked Ohio State **17-14** in the National Championship, and with that, the Cardinals have won **the ACC title and the national championship in back-to-back years**. Two seasons, two conference crowns, two national titles. That's a dynasty.\n\nHere's how they got there. Louisville beat Wake Forest to win the **ACC Championship**, then went to the Playoff as the #2 seed and rolled over Kansas State **33-7** in the **Orange Bowl**. In the semifinal they beat LSU **21-10** in the **Fiesta Bowl**, and then won a one-possession nail-biter against the #1 team in the country for the title. Louisville finishes **15-1**, and the only loss all year was back in Week 3 at California. Congratulations to the Cardinals.\n\n**🍊 SYRACUSE: 2-1 IN THE PLAYOFF**\n\nThe Orange made some noise. Seeded #5, **Syracuse** beat #12 Nebraska **24-6** in the first round, then knocked off #4 Tennessee **24-21** in the **Cotton Bowl** to reach the semifinal. That's where the run ended, a **17-12 loss to top-ranked Ohio State** in the **Peach Bowl**, the same team Louisville later beat for the title. Syracuse finishes **13-2** and was one of the last four teams standing in the country.\n\n**🦌 WAKE FOREST: 12-3**\n\n**Wake Forest** beat Oregon **38-15** in the first round, and then ran into LSU in the **Sugar Bowl**, falling **24-14**. The Deacons finish **12-3** after a great year.\n\n**📋 Around the bowls:**\n\n**Pitt** edged Texas A&M **24-23** in the **Birmingham Bowl**. **California** beat USF **22-3** in the **Fenway Bowl**. **North Carolina** beat Tulsa **35-21** in the **Military Bowl**. **Stanford** shut out UTEP **6-0** in the **Sun Bowl**.\n\nOn the other side, **Boston College** lost to Ole Miss **24-3** in the **Gasparilla Bowl**, **Clemson** fell to Utah **35-31** in the **Pop-Tarts Bowl**, and **Duke** lost to Indiana **28-24** in **Duke's Mayo Bowl**.\n\nMiami, Georgia Tech, Virginia, Virginia Tech, and NC State did not make a bowl game.\n\n**🌟 The ACC went 10-5 in the postseason**, with ten of our fifteen teams playing in a bowl or the Playoff. That's a winning rate of two-thirds, and it ended with a trophy.\n\nThanks for another great season. The offseason is here, and we'll be back for 2029.\n\nSigned,\n\nYour Commissioners",
+          "type": "text"
+        },
+        {
+          "heading": "Back-to-Back Champions: Louisville",
+          "content": "**Louisville** is the **2028 national champion** and the **2028 ACC champion**, and that makes it **two in a row** for both.\n\n**2027:** ACC Champions (30-14 over Duke), National Champions (over Duke).\n**2028:** ACC Champions (over Wake Forest), National Champions (17-14 over Ohio State).\n\nThe Cardinals finish the year **15-1** and have now won the conference title and the national championship in consecutive seasons.",
+          "type": "highlight"
+        },
+        {
+          "heading": "ACC Bowl Record: 10-5",
+          "content": "The ACC went **10-5** in the postseason, with ten teams playing in a bowl or the Playoff.\n\n**Louisville** (3-0): Orange Bowl W 33-7 over Kansas State, Fiesta Bowl W 21-10 over LSU, National Championship W 17-14 over Ohio State.\n**Syracuse** (2-1): CFP First Round W 24-6 over Nebraska, Cotton Bowl W 24-21 over Tennessee, Peach Bowl L 12-17 to Ohio State.\n**Wake Forest** (1-1): CFP First Round W 38-15 over Oregon, Sugar Bowl L 14-24 to LSU.\n**Pittsburgh** (1-0): Birmingham Bowl W 24-23 over Texas A&M.\n**California** (1-0): Fenway Bowl W 22-3 over USF.\n**North Carolina** (1-0): Military Bowl W 35-21 over Tulsa.\n**Stanford** (1-0): Sun Bowl W 6-0 over UTEP.\n**Clemson** (0-1): Pop-Tarts Bowl L 31-35 to Utah.\n**Boston College** (0-1): Gasparilla Bowl L 3-24 to Ole Miss.\n**Duke** (0-1): Duke's Mayo Bowl L 24-28 to Indiana.",
+          "type": "highlight"
+        }
+      ],
+      "tags": [
+        "postseason",
+        "cfp",
+        "national-championship",
+        "louisville",
+        "acc-championship",
+        "syracuse",
+        "bowls"
+      ]
     }
   }
 }

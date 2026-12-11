@@ -1,4 +1,4 @@
-import { getSeasonMeta, getStandings, getRankings, getSchedule, getWeeklyPost, getTeamsMap, getCoaches } from "@/lib/data";
+import { getSeasonMeta, getStandings, getLatestRankings, getSchedule, getWeeklyPost, getTeamsMap, getCoaches } from "@/lib/data";
 import GameOfWeekHero from "@/components/home/GameOfWeekHero";
 import SeasonStatRibbon from "@/components/home/SeasonStatRibbon";
 import CoachRoster from "@/components/home/CoachRoster";
@@ -16,7 +16,7 @@ export default async function HomePage() {
   const meta = await getSeasonMeta();
   const teamsMap = await getTeamsMap();
   const standings = await getStandings(meta.currentSeason);
-  const rankings = await getRankings(meta.currentSeason, meta.currentWeek);
+  const rankings = await getLatestRankings(meta.currentSeason, meta.currentWeek);
   const schedule = await getSchedule(meta.currentSeason, meta.currentWeek);
   const coaches = await getCoaches(meta.currentSeason);
 
