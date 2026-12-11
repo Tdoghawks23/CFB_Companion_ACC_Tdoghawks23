@@ -40,6 +40,7 @@ All league data lives in the `/data` directory as JSON files:
 | `rankings.json` | Top 25 poll by season and week |
 | `schedule.json` | Game schedule by season and week |
 | `weekly-posts.json` | Weekly recaps by season and week |
+| `leagues.json` | League 1 / League 2 split by season (seasons left out were one conference) |
 
 After each simulated week:
 1. Update `season-meta.json` to advance the current week
@@ -60,6 +61,31 @@ Weekly Post.
 2. Add the new season's key to `coaches.json`, `standings.json` (all teams
    0-0), `schedule.json`, `rankings.json` (preseason poll as week `0`), and
    `weekly-posts.json` (season preview as week `0`)
+
+### League 1 / League 2 seasons
+
+Starting with a split season, add that season to `leagues.json`. Seasons with
+no entry (2027, 2028) keep the single ACC table, so history is untouched.
+
+```json
+{
+  "2029": {
+    "promotionSpots": 2,
+    "relegationSpots": 2,
+    "leagues": [
+      { "id": "league-1", "name": "League 1", "shortName": "L1", "tier": 1, "teamIds": ["louisville", "..."] },
+      { "id": "league-2", "name": "League 2", "shortName": "L2", "tier": 2, "teamIds": ["miami", "..."] }
+    ]
+  }
+}
+```
+
+- In `standings.json`, `conferenceWins`/`conferenceLosses` are each team's
+  record inside its own league (its in-game conference).
+- The Standings page shows one table per league, plus a **Combined** toggle
+  ranking everyone by overall record.
+- `promotionSpots` / `relegationSpots` shade the top of League 2 and the
+  bottom of League 1. Leave them out to hide the zones.
 
 ## Deployment
 

@@ -5,6 +5,7 @@ import type {
   TeamCoach,
   SeasonMeta,
   SeasonStandings,
+  SeasonLeagues,
   WeekRankings,
   WeekSchedule,
   WeeklyPost,
@@ -52,6 +53,14 @@ export function resolveSeason(param: string | undefined, meta: SeasonMeta): numb
 export async function getStandings(season: number): Promise<SeasonStandings | null> {
   const data = await readJSON<Record<string, SeasonStandings>>('standings.json');
   return data[String(season)] ?? null;
+}
+
+/** League split for `season`, or null when that season was one conference. */
+export async function getLeagues(season: number): Promise<SeasonLeagues | null> {
+  const data = await readJSON<Record<string, SeasonLeagues>>('leagues.json');
+  const entry = data[String(season)];
+  if (!entry || entry.leagues.length < 2) return null;
+  return { ...entry, leagues: [...entry.leagues].sort((a, b) => a.tier - b.tier) };
 }
 
 export async function getRankings(season: number, week: number): Promise<WeekRankings | null> {
