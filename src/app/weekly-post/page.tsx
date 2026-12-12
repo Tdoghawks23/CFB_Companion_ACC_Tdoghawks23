@@ -27,7 +27,7 @@ export default async function WeeklyPostPage({
     await Promise.all(
       availableWeeks.map(async (week) => {
         const weekPost = await getWeeklyPost(season, week);
-        return weekPost ? { week, title: weekPost.title, publishDate: weekPost.publishDate } : null;
+        return weekPost ? { week, title: weekPost.title } : null;
       })
     )
   ).filter((e): e is ArchiveEntry => e !== null);

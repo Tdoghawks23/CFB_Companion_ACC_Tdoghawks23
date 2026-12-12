@@ -8,7 +8,6 @@ import { useRouter } from "next/navigation";
 export interface ArchiveEntry {
   week: number;
   title: string;
-  publishDate: string;
 }
 
 interface WeekArchiveProps {
@@ -78,7 +77,6 @@ export default function WeekArchive({ entries, currentWeek, season }: WeekArchiv
             >
               {entry.title}
             </span>
-            <span className="shrink-0 text-[11px] text-text-muted">{entry.publishDate}</span>
             <ChevronRight size={14} className="shrink-0 text-text-muted" />
           </button>
         ))}
