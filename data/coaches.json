@@ -32,5 +32,23 @@
     { "teamId": "virginia", "coachName": "McKinley" },
     { "teamId": "virginia-tech", "coachName": "Kieran" },
     { "teamId": "wake-forest", "coachName": "Tatum" }
+  ],
+  "2029": [
+    { "teamId": "boston-college", "coachName": "Jadin" },
+    { "teamId": "california", "coachName": "Armando" },
+    { "teamId": "clemson", "coachName": "Cam" },
+    { "teamId": "duke", "coachName": "Nick" },
+    { "teamId": "florida-state", "coachName": "Landon" },
+    { "teamId": "georgia-tech", "coachName": "Colby" },
+    { "teamId": "louisville", "coachName": "Marv" },
+    { "teamId": "miami", "coachName": "Mike" },
+    { "teamId": "north-carolina", "coachName": "Kenny" },
+    { "teamId": "pittsburgh", "coachName": "Peyton" },
+    { "teamId": "smu", "coachName": "Michael" },
+    { "teamId": "stanford", "coachName": "Jacob" },
+    { "teamId": "syracuse", "coachName": "Taylor" },
+    { "teamId": "virginia", "coachName": "McKinley" },
+    { "teamId": "virginia-tech", "coachName": "Kieran" },
+    { "teamId": "wake-forest", "coachName": "Tatum" }
   ]
 }
