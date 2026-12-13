@@ -53,6 +53,19 @@
       "conference": "ACC"
     },
     {
+      "id": "florida-state",
+      "name": "Florida State",
+      "mascot": "Seminoles",
+      "fullName": "Florida State Seminoles",
+      "abbreviation": "FSU",
+      "primaryColor": "#782F40",
+      "secondaryColor": "#CEB888",
+      "logo": "/assets/teams/florida-state.png",
+      "location": "Tallahassee, FL",
+      "stadium": "Doak Campbell Stadium",
+      "conference": "ACC"
+    },
+    {
       "id": "georgia-tech",
       "name": "Georgia Tech",
       "mascot": "Yellow Jackets",
@@ -128,6 +141,19 @@
       "logo": "/assets/teams/pittsburgh.png",
       "location": "Pittsburgh, PA",
       "stadium": "Acrisure Stadium",
+      "conference": "ACC"
+    },
+    {
+      "id": "smu",
+      "name": "SMU",
+      "mascot": "Mustangs",
+      "fullName": "SMU Mustangs",
+      "abbreviation": "SMU",
+      "primaryColor": "#CC0035",
+      "secondaryColor": "#354CA1",
+      "logo": "/assets/teams/smu.png",
+      "location": "Dallas, TX",
+      "stadium": "Gerald J. Ford Stadium",
       "conference": "ACC"
     },
     {

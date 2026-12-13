@@ -115,3 +115,25 @@ export interface WeeklyPost {
   sections: PostSection[];
   tags: string[];
 }
+
+/** One tier of a split season (in-game, each league is its own conference). */
+export interface League {
+  id: string;
+  /** Display name, e.g. "League 1". */
+  name: string;
+  /** Short badge label, e.g. "L1". */
+  shortName: string;
+  /** 1 = top tier. Leagues display in tier order. */
+  tier: number;
+  teamIds: string[];
+}
+
+/** League setup for one season. Seasons without an entry in leagues.json
+ * were played as one conference and render the single standings table. */
+export interface SeasonLeagues {
+  leagues: League[];
+  /** Teams promoted out of each lower league at season's end. Leave out to hide the zone. */
+  promotionSpots?: number;
+  /** Teams relegated out of each upper league at season's end. Leave out to hide the zone. */
+  relegationSpots?: number;
+}

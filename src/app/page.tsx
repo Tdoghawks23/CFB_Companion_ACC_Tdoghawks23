@@ -1,4 +1,4 @@
-import { getSeasonMeta, getStandings, getLatestRankings, getSchedule, getWeeklyPost, getTeamsMap, getCoaches } from "@/lib/data";
+import { getSeasonMeta, getStandings, getLatestRankings, getSchedule, getWeeklyPost, getTeamsMap, getCoaches, getLeagues } from "@/lib/data";
 import GameOfWeekHero from "@/components/home/GameOfWeekHero";
 import SeasonStatRibbon from "@/components/home/SeasonStatRibbon";
 import CoachRoster from "@/components/home/CoachRoster";
@@ -16,6 +16,7 @@ export default async function HomePage() {
   const meta = await getSeasonMeta();
   const teamsMap = await getTeamsMap();
   const standings = await getStandings(meta.currentSeason);
+  const leagues = await getLeagues(meta.currentSeason);
   const rankings = await getLatestRankings(meta.currentSeason, meta.currentWeek);
   const schedule = await getSchedule(meta.currentSeason, meta.currentWeek);
   const coaches = await getCoaches(meta.currentSeason);
@@ -71,7 +72,7 @@ export default async function HomePage() {
 
         <div className="grid grid-cols-1 lg:grid-cols-2 gap-6 mb-8">
           {standings && (
-            <QuickStandings standings={standings.teams} teamsMap={teamsMap} />
+            <QuickStandings standings={standings.teams} teamsMap={teamsMap} leagues={leagues} />
           )}
           {rankings && (
             <QuickRankings rankings={rankings.rankings} teamsMap={teamsMap} />
