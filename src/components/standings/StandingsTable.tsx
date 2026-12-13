@@ -44,7 +44,7 @@ function sortForDisplay(teams: TeamStanding[]): TeamStanding[] {
 }
 
 const headerCell =
-  "text-right py-3 px-[10px] text-[9px] uppercase tracking-[0.12em] text-text-muted font-normal whitespace-nowrap";
+  "text-center py-3 px-[10px] text-[9px] uppercase tracking-[0.12em] text-text-muted font-normal whitespace-nowrap";
 
 export default function StandingsTable({
   standings,
@@ -60,11 +60,11 @@ export default function StandingsTable({
   return (
     <div className="relative">
       <div className="table-scroll overflow-x-auto scrollbar-hide">
-        <table className="w-full min-w-[640px]">
+        <table className="w-full min-w-[640px] table-fixed">
           <thead>
             <tr className="border-b border-acc-blue/20">
-              <th className={clsx(headerCell, "text-left w-8")}>#</th>
-              <th className={clsx(headerCell, "text-left")}>Team</th>
+              <th className={clsx(headerCell, "text-left w-12")}>#</th>
+              <th className={clsx(headerCell, "text-left w-[220px] md:w-[260px]")}>Team</th>
               <th className={headerCell}>Overall</th>
               <th className={headerCell}>Conf</th>
               <th className={headerCell}>PF</th>
@@ -112,21 +112,21 @@ export default function StandingsTable({
                       )}
                     </div>
                   </td>
-                  <td className="py-[11px] px-[10px] text-right text-text-secondary text-sm whitespace-nowrap">
+                  <td className="py-[11px] px-[10px] text-center text-text-secondary text-sm whitespace-nowrap">
                     {s.overallWins}-{s.overallLosses}
                   </td>
-                  <td className="py-[11px] px-[10px] text-right whitespace-nowrap">
+                  <td className="py-[11px] px-[10px] text-center whitespace-nowrap">
                     <span className="font-[family-name:var(--font-oswald)] font-semibold">
                       {s.conferenceWins}-{s.conferenceLosses}
                     </span>
                   </td>
-                  <td className="py-[11px] px-[10px] text-right font-[family-name:var(--font-oswald)] font-semibold text-text-secondary text-sm">
+                  <td className="py-[11px] px-[10px] text-center font-[family-name:var(--font-oswald)] font-semibold text-text-secondary text-sm">
                     {s.pointsFor}
                   </td>
-                  <td className="py-[11px] px-[10px] text-right font-[family-name:var(--font-oswald)] font-semibold text-text-secondary text-sm">
+                  <td className="py-[11px] px-[10px] text-center font-[family-name:var(--font-oswald)] font-semibold text-text-secondary text-sm">
                     {s.pointsAgainst}
                   </td>
-                  <td className="py-[11px] px-[10px] text-right">
+                  <td className="py-[11px] px-[10px] text-center">
                     <span
                       className={clsx(
                         "text-sm font-medium",
