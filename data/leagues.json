@@ -1,1 +1,38 @@
-{}
+{
+  "2029": {
+    "leagues": [
+      {
+        "id": "premier-league",
+        "name": "Premier League",
+        "shortName": "PREM",
+        "tier": 1,
+        "teamIds": [
+          "louisville",
+          "wake-forest",
+          "duke",
+          "syracuse",
+          "boston-college",
+          "pittsburgh",
+          "california",
+          "stanford"
+        ]
+      },
+      {
+        "id": "the-championship",
+        "name": "The Championship",
+        "shortName": "CHAMP",
+        "tier": 2,
+        "teamIds": [
+          "clemson",
+          "miami",
+          "georgia-tech",
+          "north-carolina",
+          "virginia",
+          "virginia-tech",
+          "florida-state",
+          "smu"
+        ]
+      }
+    ]
+  }
+}
