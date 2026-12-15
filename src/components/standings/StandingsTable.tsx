@@ -63,10 +63,10 @@ export default function StandingsTable({
         <table className="w-full min-w-[640px] table-fixed">
           <thead>
             <tr className="border-b border-acc-blue/20">
-              <th className={clsx(headerCell, "text-left w-12")}>#</th>
-              <th className={clsx(headerCell, "text-left w-[220px] md:w-[260px]")}>Team</th>
-              <th className={headerCell}>Overall</th>
-              <th className={headerCell}>Conf</th>
+              <th className={clsx(headerCell, "text-left w-10 md:w-12")}>#</th>
+              <th className={clsx(headerCell, "text-left w-[168px] md:w-[260px]")}>Team</th>
+              <th className={clsx(headerCell, "w-[64px] md:w-auto")}>Overall</th>
+              <th className={clsx(headerCell, "w-[64px] md:w-auto")}>Conf</th>
               <th className={headerCell}>PF</th>
               <th className={headerCell}>PA</th>
               <th className={headerCell}>Strk</th>
@@ -102,14 +102,17 @@ export default function StandingsTable({
                     {i + 1}
                   </td>
                   <td className="py-[11px] px-[10px]">
-                    <div className="flex items-center gap-3 min-w-[150px]">
+                    <div className="flex items-center gap-2.5 md:gap-3 min-w-0 md:min-w-[150px]">
                       <TeamTile abbreviation={team.abbreviation} primaryColor={team.primaryColor} size="sm" />
-                      <span className="text-[13.5px] font-medium truncate">{team.name}</span>
-                      {badge && (
-                        <span className="shrink-0 rounded px-1.5 py-0.5 bg-bg-elevated font-[family-name:var(--font-oswald)] text-[10px] font-semibold tracking-[0.08em] text-text-secondary">
-                          {badge}
-                        </span>
-                      )}
+                      {/* Phones stack the league tag under the name so long names don't truncate. */}
+                      <div className="min-w-0 flex flex-col items-start gap-0.5 md:flex-row md:items-center md:gap-3">
+                        <span className="max-w-full text-[13.5px] font-medium truncate">{team.name}</span>
+                        {badge && (
+                          <span className="shrink-0 rounded px-1.5 py-0.5 bg-bg-elevated font-[family-name:var(--font-oswald)] text-[10px] font-semibold tracking-[0.08em] text-text-secondary">
+                            {badge}
+                          </span>
+                        )}
+                      </div>
                     </div>
                   </td>
                   <td className="py-[11px] px-[10px] text-center text-text-secondary text-sm whitespace-nowrap">
